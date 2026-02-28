@@ -1,0 +1,11 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "app-background",
+      "description": "A high-quality, professional modern workspace background",
+      "imageUrl": "https://picsum.photos/seed/punctual-pulse-bg/1920/1080",
+      "imageHint": "modern workspace"
+    }
+  ]
+}
